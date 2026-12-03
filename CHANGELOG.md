@@ -11,6 +11,11 @@ version in [`docs/changelog/`](docs/changelog/):
 
 ## [Unreleased]
 
+### Fixed
+
+- `status` and `doctor` now exit quietly when a pipe reader closes stdout
+  before the report is fully written. (#TBD)
+
 ## [3.7.1] - 2026-12-03
 
 ### Fixed
